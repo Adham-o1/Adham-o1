@@ -92,7 +92,7 @@ I’m always learning, always building, and always pushing myself to master new 
 - **Operating System**
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=windows, linux" />
+    <img src="https://skillicons.dev/icons?i=windows,linux" />
   </a>
 </p>
 
